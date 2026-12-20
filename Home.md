@@ -9,7 +9,7 @@ Month | Project | Type | Main skills|
 January | Photography Portfolio & EXIF Explorer | Development | ASP.NET, React, SQL
 February | Gym Progress Analytics | Data Science | Python, statistics, visualisation
 March | Paddleboarding Route Planner | Development | APIs, mapping, AWS
-**April** | **Motorcycle Price Predictor **| **Data Science** | **Regression, machine learning**
+**April** | **Motorcycle Price Predictor** | **Data Science** | **Regression, machine learning**
 May | Scuba Diving Logbook | Development | C#, Blazor, SQL
 June | Wildlife Photography Image Classifier | Data Science | Computer vision, PyTorch
 July | Outdoor Conditions Data Pipeline | Development | AWS, serverless, ETL
